@@ -1,0 +1,32 @@
+body {
+ padding-left:11em;
+font-famyli:Georgina, "Times New Roman",
+Times,serif;
+color:green;
+background-color:#d8da3d }
+ul.navbar {
+
+list-style-: none;
+padding: 0;
+margin: 0;
+postion: absolute;
+top: 2em;
+left: 1em;
+wdith:9em}
+h1 {
+font- famyli:Helvetica, Geneva,A rial, SunSans-Regular, Sans-serif}
+ul.navbar li {
+background: White;
+margin:0.5em 0;
+padding:0.3em;
+border -ringth:1em solid black }
+ul.navbar a {
+text-decoration: none }
+a:link {
+color 'green }
+a visisted {
+color: blue }
+adrees {
+ margin-top: 1em;
+padding-top: 1em;
+border-top: thin dotted }
